@@ -1,0 +1,9 @@
+Welcome to the Hekfb wiki!
+Hy
+
+Pkg update && pkg upgrade
+Pkg install python
+Pkg install git
+Pip request
+Pip mechanize
+Git clone https://github.com/ryan85860/heckfb
